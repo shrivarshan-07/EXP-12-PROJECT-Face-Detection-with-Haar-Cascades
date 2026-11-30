@@ -121,7 +121,7 @@ The complete implementation is available in the Jupyter Notebook:
 
 `Ex 12.ipynb`
 
-```
+```python
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
