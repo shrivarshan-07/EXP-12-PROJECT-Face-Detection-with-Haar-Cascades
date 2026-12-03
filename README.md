@@ -122,6 +122,10 @@ The complete implementation is available in the Jupyter Notebook:
 `Ex 12.ipynb`
 
 ```python
+## EXP-12 - Face Detection with Haar Cascades
+## Designed By : Shrivarshan P G
+## Register No : 212225240146
+
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
@@ -253,7 +257,7 @@ class_labels = {
 }
 
 # Step 4: Read the image
-image = cv2.imread('sv.jpeg')
+image = cv2.imread('gp.jpeg')
 (h, w) = image.shape[:2]
 
 # Convert image to RGB for displaying with Matplotlib
@@ -344,7 +348,8 @@ plt.show()
 
 ### IV) Object Detection Using MobileNet-SSD
 
-<img width="642" height="415" alt="image" src="https://github.com/user-attachments/assets/067ea273-c4ff-4ad0-bee0-3e5ba7545ed5" />
+<img width="657" height="507" alt="image" src="https://github.com/user-attachments/assets/d9ca0ff0-d6cc-405e-b548-5fc6ae06af68" />
+
 
 ### V) Canny Edge Detection
 
